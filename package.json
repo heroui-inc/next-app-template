@@ -10,8 +10,8 @@
 		"lint": "eslint --fix"
 	},
 	"dependencies": {
-		"@heroui/react": "3.2.8",
-		"@heroui/styles": "3.2.8",
+		"@heroui/react": "3.2.9",
+		"@heroui/styles": "3.2.9",
 		"clsx": "2.1.1",
 		"intl-messageformat": "10.7.18",
 		"next": "16.4.6",

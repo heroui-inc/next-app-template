@@ -1,5 +1,5 @@
 allowBuilds:
   unrs-resolver: true
 minimumReleaseAgeExclude:
-  - '@heroui/react@3.2.8'
-  - '@heroui/styles@3.2.8'
+  - '@heroui/react@3.2.8 || 3.2.9'
+  - '@heroui/styles@3.2.8 || 3.2.9'
